@@ -61,7 +61,7 @@ Three owners, one rule — the owner is whoever could legitimately be a co-autho
   artefact does not check.
 * *https://github.com/metadatastician[metadatastician]* — shared authorship and shared tooling:
   joint research and the estate's infrastructure.
-* *https://github.com/invisible-door-studios[Invisible Door Studios]* — the game studio, with Joshua.
+* *https://github.com/catachresis-colloquium[CC-Studio]* — the game studio, with Joshua.
 
 Repos that are only a promise are private until they hold a theorem, running code or a decision
 record; duplicates are archived, not deleted.
