@@ -14,7 +14,7 @@ My research investigates the foundations of computation when systems are organiz
 ### Core Research Pillars & Verified Artifacts
 
 1. **Foundational Type & Category Theory:**
-   * **Absolute Zero:** Polyglot formalization (Coq, Lean 4, Agda, Isabelle, Mizar, Z3) of Certified Null Operations (CNO) and Observational Null Disclosure (OND).
+   * **Absolute Zero:** Formalization of Certified Null Operations (CNO) and Observational Null Disclosure (OND).
    * **Substructural Residues & Tropical Typing:** Dependency-free Lean 4 formalization of max-plus resource typing ($0$ axioms, $0$ sorry), establishing exact dynamic worst-case cost bounds.
    * **Epistemic & Echo Modalities:** Constructive Agda developments formalizing standpoint-indexed warrants, semantic proof transport, and preimage homotopy fibers ($\Sigma (x : A), f(x) \equiv y$).
 
